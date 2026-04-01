@@ -9,7 +9,9 @@ export function Footer() {
       <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2 text-sm text-secondary">
-            <span>Built with</span>
+            <span>Built by</span>
+            <span className="font-semibold text-primary">Haris</span>
+            <span>with</span>
             <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500" />
             <span>using Next.js, TypeScript & Tailwind</span>
           </div>
@@ -55,7 +57,7 @@ export function Footer() {
           </div>
 
           <a
-            href="https://github.com"
+            href="https://github.com/muharis007/AI-Model-Tracker"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 text-sm text-secondary hover:text-primary transition-colors"
@@ -63,6 +65,10 @@ export function Footer() {
             <GithubIcon className="w-4 h-4" />
             <span>View on GitHub</span>
           </a>
+        </div>
+
+        <div className="mt-6 pt-4 border-t border-border text-center text-xs text-secondary">
+          © {new Date().getFullYear()} Haris. All rights reserved.
         </div>
       </div>
     </footer>

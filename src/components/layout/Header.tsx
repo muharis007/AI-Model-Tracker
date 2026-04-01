@@ -26,7 +26,7 @@ export function Header() {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://github.com"
+              href="https://github.com/muharis007/AI-Model-Tracker"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-lg border border-border bg-surface hover:bg-surface-hover transition-colors"
