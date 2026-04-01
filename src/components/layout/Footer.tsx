@@ -1,6 +1,6 @@
 "use client";
 
-import { Heart, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { GithubIcon } from "@/components/ui/GithubIcon";
 
 export function Footer() {
@@ -11,8 +11,6 @@ export function Footer() {
           <div className="flex items-center gap-2 text-sm text-secondary">
             <span>Built by</span>
             <span className="font-semibold text-primary">Haris</span>
-            <span>with</span>
-            <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500" />
             <span>using Next.js, TypeScript & Tailwind</span>
           </div>
 
