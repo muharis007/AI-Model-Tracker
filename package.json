@@ -1,7 +1,21 @@
 {
   "name": "ai-model-tracker",
-  "version": "0.1.0",
-  "private": true,
+  "version": "1.0.0",
+  "private": false,
+  "description": "A living intelligence dashboard that tracks the global AI model landscape — 50+ models, 15+ companies, 40+ data centers with real benchmarks, interactive 3D globe, and auto-discovery scrapers.",
+  "author": "Haris",
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "machine-learning",
+    "dashboard",
+    "nextjs",
+    "llm",
+    "benchmark",
+    "tracker",
+    "globe",
+    "data-visualization"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,18 +23,33 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@tsparticles/react": "^3.0.0",
+    "@tsparticles/slim": "^3.9.1",
+    "cheerio": "^1.2.0",
+    "d3": "^7.9.0",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.7.0",
     "next": "16.2.1",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-globe.gl": "^2.37.0",
+    "react-simple-maps": "^3.0.0",
+    "recharts": "^3.8.1",
+    "swr": "^2.4.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/cheerio": "^0.22.35",
+    "@types/d3": "^7.4.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/react-simple-maps": "^3.0.6",
+    "@types/topojson-specification": "^1.0.5",
     "eslint": "^9",
     "eslint-config-next": "16.2.1",
     "tailwindcss": "^4",
+    "tsx": "^4.21.0",
     "typescript": "^5"
   }
 }

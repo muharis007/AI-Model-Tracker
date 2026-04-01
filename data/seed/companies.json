@@ -1,0 +1,137 @@
+[
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "logoUrl": "https://logo.clearbit.com/openai.com",
+    "hq": "San Francisco, CA",
+    "country": "US",
+    "founded": 2015,
+    "website": "https://openai.com"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "logoUrl": "https://logo.clearbit.com/anthropic.com",
+    "hq": "San Francisco, CA",
+    "country": "US",
+    "founded": 2021,
+    "website": "https://anthropic.com"
+  },
+  {
+    "id": "google",
+    "name": "Google DeepMind",
+    "logoUrl": "https://logo.clearbit.com/deepmind.google",
+    "hq": "Mountain View, CA",
+    "country": "US",
+    "founded": 2010,
+    "website": "https://deepmind.google"
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "logoUrl": "https://logo.clearbit.com/meta.com",
+    "hq": "Menlo Park, CA",
+    "country": "US",
+    "founded": 2004,
+    "website": "https://ai.meta.com"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral AI",
+    "logoUrl": "https://logo.clearbit.com/mistral.ai",
+    "hq": "Paris, France",
+    "country": "FR",
+    "founded": 2023,
+    "website": "https://mistral.ai"
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "logoUrl": "https://logo.clearbit.com/x.ai",
+    "hq": "San Francisco, CA",
+    "country": "US",
+    "founded": 2023,
+    "website": "https://x.ai"
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "logoUrl": "https://logo.clearbit.com/cohere.com",
+    "hq": "Toronto, ON",
+    "country": "CA",
+    "founded": 2019,
+    "website": "https://cohere.com"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "logoUrl": "https://logo.clearbit.com/deepseek.com",
+    "hq": "Hangzhou, China",
+    "country": "CN",
+    "founded": 2023,
+    "website": "https://deepseek.com"
+  },
+  {
+    "id": "alibaba",
+    "name": "Alibaba Cloud",
+    "logoUrl": "https://logo.clearbit.com/alibabacloud.com",
+    "hq": "Hangzhou, China",
+    "country": "CN",
+    "founded": 1999,
+    "website": "https://www.alibabacloud.com"
+  },
+  {
+    "id": "01ai",
+    "name": "01.AI",
+    "logoUrl": "https://logo.clearbit.com/01.ai",
+    "hq": "Beijing, China",
+    "country": "CN",
+    "founded": 2023,
+    "website": "https://01.ai"
+  },
+  {
+    "id": "stability",
+    "name": "Stability AI",
+    "logoUrl": "https://logo.clearbit.com/stability.ai",
+    "hq": "London, UK",
+    "country": "GB",
+    "founded": 2019,
+    "website": "https://stability.ai"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "logoUrl": "https://logo.clearbit.com/runwayml.com",
+    "hq": "New York, NY",
+    "country": "US",
+    "founded": 2018,
+    "website": "https://runwayml.com"
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "logoUrl": "https://logo.clearbit.com/microsoft.com",
+    "hq": "Redmond, WA",
+    "country": "US",
+    "founded": 1975,
+    "website": "https://microsoft.com"
+  },
+  {
+    "id": "tii",
+    "name": "Technology Innovation Institute",
+    "logoUrl": "https://logo.clearbit.com/tii.ae",
+    "hq": "Abu Dhabi, UAE",
+    "country": "AE",
+    "founded": 2020,
+    "website": "https://tii.ae"
+  },
+  {
+    "id": "databricks",
+    "name": "Databricks",
+    "logoUrl": "https://logo.clearbit.com/databricks.com",
+    "hq": "San Francisco, CA",
+    "country": "US",
+    "founded": 2013,
+    "website": "https://databricks.com"
+  }
+]

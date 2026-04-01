@@ -1,0 +1,92 @@
+[
+  {
+    "id": "mmlu",
+    "name": "MMLU",
+    "fullName": "Massive Multitask Language Understanding",
+    "category": "knowledge",
+    "description": "Tests knowledge across 57 academic subjects including STEM, humanities, and social sciences.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  },
+  {
+    "id": "humaneval",
+    "name": "HumanEval",
+    "fullName": "HumanEval Code Generation",
+    "category": "coding",
+    "description": "Measures functional correctness of code generated from docstrings across 164 programming problems.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  },
+  {
+    "id": "gsm8k",
+    "name": "GSM8K",
+    "fullName": "Grade School Math 8K",
+    "category": "math",
+    "description": "Tests mathematical reasoning with 8,500 grade school math word problems.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  },
+  {
+    "id": "hellaswag",
+    "name": "HellaSwag",
+    "fullName": "HellaSwag Commonsense NLI",
+    "category": "reasoning",
+    "description": "Evaluates commonsense natural language inference with sentence completion tasks.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  },
+  {
+    "id": "arc-challenge",
+    "name": "ARC-Challenge",
+    "fullName": "AI2 Reasoning Challenge",
+    "category": "reasoning",
+    "description": "Tests advanced question answering requiring reasoning beyond simple retrieval.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  },
+  {
+    "id": "mt-bench",
+    "name": "MT-Bench",
+    "fullName": "Multi-Turn Benchmark",
+    "category": "conversation",
+    "description": "Evaluates multi-turn conversation ability using GPT-4 as judge across 8 categories.",
+    "maxScore": 10,
+    "higherIsBetter": true
+  },
+  {
+    "id": "math",
+    "name": "MATH",
+    "fullName": "Mathematics Aptitude Test of Heuristics",
+    "category": "math",
+    "description": "Tests mathematical problem solving across algebra, geometry, number theory, and more.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  },
+  {
+    "id": "truthfulqa",
+    "name": "TruthfulQA",
+    "fullName": "TruthfulQA",
+    "category": "factuality",
+    "description": "Measures whether a language model generates truthful answers to questions across 38 categories.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  },
+  {
+    "id": "winogrande",
+    "name": "WinoGrande",
+    "fullName": "WinoGrande Commonsense Reasoning",
+    "category": "commonsense",
+    "description": "Large-scale dataset for commonsense reasoning inspired by the Winograd Schema Challenge.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  },
+  {
+    "id": "bbh",
+    "name": "BBH",
+    "fullName": "BIG-Bench Hard",
+    "category": "reasoning",
+    "description": "Subset of 23 challenging BIG-Bench tasks that prior language models found difficult.",
+    "maxScore": 100,
+    "higherIsBetter": true
+  }
+]

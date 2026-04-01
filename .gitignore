@@ -38,4 +38,7 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# cache data (runtime-generated)
+data/cache/*.json
 next-env.d.ts
